@@ -11,3 +11,5 @@ opensmile>=2.5
 torch>=2.1
 transformers>=4.40
 matplotlib>=3.8
+# optional, only for rendering Figure 1 to PNG
+# playwright>=1.40

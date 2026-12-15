@@ -1,6 +1,6 @@
 # PVQD Telehealth Voice Benchmark
 
-Code, result tables and figures for the study **"Speech Foundation Models Versus the Acoustic Voice Quality Index for Dysphonia Severity Estimation Under Smartphone, Telehealth, and Cross-Site Conditions"** (Ramzan HA, Ramzan S, Kalsoom T, Adnan M, et al., 2026; manuscript submitted to the *Journal of Voice*).
+Code, result tables and figures for the study **"Speech Foundation Models Versus AVQI for Dysphonia Severity: A Cross-Site Smartphone and Telehealth Benchmark"** (Ramzan HA, Ramzan S, Kalsoom T, Adnan M, et al., 2026; manuscript submitted to the *Journal of Voice*).
 
 The benchmark asks three questions about automatic estimation of CAPE-V overall dysphonia severity:
 
@@ -16,7 +16,7 @@ The benchmark asks three questions about automatic estimation of CAPE-V overall 
 |---|---|
 | On clean recordings, foundation-model embeddings estimate severity more accurately than AVQI-3 | Random 5×5 CV: HuBERT-Large (whole) r = 0.932, MAE = 6.9; AVQI-3 r = 0.813, MAE = 10.9 |
 | Against a fair reference (mean of the other two experts), models agree with the panel more closely than a single expert | MAE 9.4 (WavLM-Large, sentences) vs 13.2 (single expert); 95 % CI of the difference excludes 0 for all three raters |
-| Random splits overstate the gains; a fixed clinical index does not move | Leave-one-site-out: learned models drop to r = 0.86–0.88; AVQI-3 stays at r = 0.807 |
+| Random splits overstate the gains; a fixed clinical index does not move | Leave-one-site-out: foundation models drop to r = 0.85–0.88; AVQI-3 stays at r = 0.807 |
 | Whole recordings carry site information through differing task protocols | For 5 of 5 feature sets, whole recordings identify the site more easily and lose more on an unseen site than sentences |
 | AVQI-3 and CPPS keep their ranking but lose their calibration under noise and reverberation | Unseen site, 20 dB noise: AVQI-3 bias +22.4 CAPE-V points; WavLM-Large −0.5 |
 | WavLM-Large is the most robust model | Lower MAE than AVQI-3 in all 8 conditions (paired bootstrap, p < 0.05); telehealth chain MAE 11.8 vs 21.4 |
@@ -62,8 +62,10 @@ python scripts/10a_degradations.py           # 8 recording conditions (CPU, mult
 python scripts/10b_degraded_eval.py          # train clean, test degraded (GPU for embeddings)
 python scripts/11_statistics.py              # fair human comparison, conformal, paired tests, Bland-Altman
 python scripts/12_figures.py                 # Figures 2-6
-python scripts/13_fig1_framework.py          # Figure 1 (schematic)
+python scripts/13_fig1_framework.py          # Figure 1 (framework, SVG + 1000-dpi PNG)
 ```
+
+Figure 1 is written as SVG; the PNG copy is rendered with Playwright and Chromium (`pip install playwright && playwright install chromium`). Without Playwright the script still writes the SVG.
 
 On Google Colab, mount Drive, set `os.environ["PVQD_ROOT"] = "/content/drive/MyDrive/pvqd_benchmark"`, and run each script with `!python scripts/<name>.py`. Every step that processes files saves its progress and skips finished work when it is run again.
 
@@ -84,7 +86,7 @@ Measured run times on Colab (T4 GPU, 2 CPU cores): step 6 about 9 minutes; step 
 ```
 scripts/     pipeline (common.py and praat_measures.py hold shared code)
 results/     values reported in the manuscript
-figures/     Figures 1-6 of the manuscript
+figures/     Figures 1-6 of the manuscript (Figure 1 also as SVG)
 ```
 
 `results/` holds the summary tables reported in the paper: `summary_clean.csv` (clean CV and leave-one-site-out), `deg_summary_loso.csv` and `deg_summary_cv.csv` (all conditions), `statistics_tables.csv` (fair human comparison, conformal coverage), `paired_tests_vs_avqi3.csv`, `bland_altman_loso.csv`, `site_probe.csv`, `reliability_and_sites.csv`, `avqi_shift_by_condition.csv` and `rater_reliability.json`. Running the pipeline writes the full per-recording predictions behind these tables to `$PVQD_ROOT/results/`.
@@ -92,6 +94,13 @@ figures/     Figures 1-6 of the manuscript
 ## Limitations
 
 The smartphone microphone condition is a parametric filter, not a measured device response, and the noise and room conditions are simulated. Task boundaries for degraded audio come from the clean recordings, which separates the effect of degradation from segmentation errors. PVQD has one recording per speaker and five sites of unequal size, so per-site results for small sites have wide uncertainty.
+
+## Citation
+
+If you use this code or the benchmark settings, please cite the article and the database:
+
+* Ramzan HA, Ramzan S, Kalsoom T, Adnan M, et al. Speech foundation models versus AVQI for dysphonia severity: a cross-site smartphone and telehealth benchmark. *Journal of Voice* (submitted), 2026.
+* Walden PR. Perceptual Voice Qualities Database (PVQD). Mendeley Data; 2022. Version 4. doi:10.17632/9dz247gnyb.4
 
 ## License
 
