@@ -1,0 +1,40 @@
+{
+  "capev_severity": {
+    "scale": "CAPE-V overall severity (0-100)",
+    "n_files": 296,
+    "ratings_per_column": {"Rater 1 Time 1": 296, "Rater 2 Time 1": 296, "Rater 3 Time 1": 296, "Rater 4 Time 1": 49,
+                           "Rater 1 time 2": 296, "Rater 2 Time 2": 296, "Rater 3 Time 2": 296, "Rater 4 Time 2": 49},
+    "inter_rater_raters_used": ["Rater 1 Time 1", "Rater 2 Time 1", "Rater 3 Time 1"],
+    "inter_rater_files": 296,
+    "ICC2_single": 0.746, "ICC2_single_CI95": [0.698, 0.786],
+    "ICC2k_average": 0.898, "ICC2k_average_CI95": [0.874, 0.917],
+    "intra_rater": {
+      "rater1": {"n": 296, "ICC2_1": 0.905, "pearson": 0.905, "MAE": 8.81},
+      "rater2": {"n": 296, "ICC2_1": 0.863, "pearson": 0.863, "MAE": 9.46},
+      "rater3": {"n": 296, "ICC2_1": 0.918, "pearson": 0.918, "MAE": 7.36},
+      "rater4": {"n": 49, "ICC2_1": 0.669, "pearson": 0.678, "MAE": 8.49}
+    },
+    "human_vs_other_raters": {
+      "Rater 1 Time 1": {"n": 296, "pearson": 0.829, "MAE": 13.58, "RMSE": 17.59, "pct_within_10": 47.0},
+      "Rater 2 Time 1": {"n": 296, "pearson": 0.792, "MAE": 13.28, "RMSE": 17.75, "pct_within_10": 52.7},
+      "Rater 3 Time 1": {"n": 296, "pearson": 0.82, "MAE": 12.79, "RMSE": 16.43, "pct_within_10": 48.6}
+    }
+  },
+  "grbas_grade": {
+    "scale": "GRBAS grade (0-3)",
+    "n_files": 296,
+    "ICC2_single": 0.716, "ICC2_single_CI95": [0.666, 0.76],
+    "ICC2k_average": 0.883, "ICC2k_average_CI95": [0.857, 0.905],
+    "intra_rater": {
+      "rater1": {"n": 296, "ICC2_1": 0.845, "pearson": 0.844, "MAE": 0.31},
+      "rater2": {"n": 296, "ICC2_1": 0.794, "pearson": 0.793, "MAE": 0.34},
+      "rater3": {"n": 296, "ICC2_1": 0.881, "pearson": 0.883, "MAE": 0.23},
+      "rater4": {"n": 49, "ICC2_1": 0.519, "pearson": 0.534, "MAE": 0.47}
+    },
+    "human_vs_other_raters": {
+      "Rater 1 Time 1": {"n": 296, "pearson": 0.805, "MAE": 0.49, "RMSE": 0.67, "pct_within_1": 94.6},
+      "Rater 2 Time 1": {"n": 296, "pearson": 0.752, "MAE": 0.51, "RMSE": 0.69, "pct_within_1": 93.2},
+      "Rater 3 Time 1": {"n": 296, "pearson": 0.807, "MAE": 0.47, "RMSE": 0.65, "pct_within_1": 95.9}
+    }
+  }
+}

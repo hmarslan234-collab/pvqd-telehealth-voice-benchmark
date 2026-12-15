@@ -1,0 +1,70 @@
+table,key,method,value_1,value_2,value_3,value_4,note
+fair_human,mean_over_raters,hubert_large_whole,0.90,8.64,66.67,-4.56,"r, MAE, % within 10, MAE minus single expert"
+fair_human,mean_over_raters,wavlm_large_whole,0.89,8.96,65.15,-4.24,"r, MAE, % within 10, MAE minus single expert"
+fair_human,mean_over_raters,wavlm_large_sentences,0.88,9.44,59.56,-3.76,"r, MAE, % within 10, MAE minus single expert"
+fair_human,mean_over_raters,whisper_small_sentences,0.88,9.68,58.74,-3.52,"r, MAE, % within 10, MAE minus single expert"
+fair_human,mean_over_raters,avqi3,0.78,12.15,49.18,-1.05,"r, MAE, % within 10, MAE minus single expert"
+fair_human,mean_over_raters,human (single expert),0.81,13.20,49.65,0.00,"r, MAE, % within 10, MAE minus single expert"
+fair_human_ci,rater1,avqi3,-0.64,-2.16,0.88,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater1,wavlm_large_sentences,-3.92,-5.29,-2.47,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater1,whisper_small_sentences,-3.60,-4.95,-2.19,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater1,hubert_large_whole,-4.51,-5.84,-3.32,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater1,wavlm_large_whole,-4.12,-5.49,-2.79,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater2,avqi3,-1.84,-3.36,-0.27,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater2,wavlm_large_sentences,-4.61,-6.09,-3.20,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater2,whisper_small_sentences,-4.21,-5.66,-2.82,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater2,hubert_large_whole,-5.13,-6.59,-3.82,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater2,wavlm_large_whole,-4.79,-6.11,-3.43,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater3,avqi3,-0.67,-2.20,0.77,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater3,wavlm_large_sentences,-2.75,-3.92,-1.57,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater3,whisper_small_sentences,-2.74,-3.94,-1.56,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater3,hubert_large_whole,-4.04,-5.27,-2.83,,"MAE difference vs that expert, 95% CI"
+fair_human_ci,rater3,wavlm_large_whole,-3.81,-4.98,-2.65,,"MAE difference vs that expert, 95% CI"
+conformal_loso,clean,avqi3,0.86,45.6,,,"coverage, mean width (CAPE-V points)"
+conformal_loso,pink20,avqi3,0.43,,,,coverage
+conformal_loso,pink10,avqi3,0.15,,,,coverage
+conformal_loso,reverb05,avqi3,0.65,,,,coverage
+conformal_loso,mic,avqi3,0.84,,,,coverage
+conformal_loso,phone_nb,avqi3,0.81,,,,coverage
+conformal_loso,opus12,avqi3,0.82,,,,coverage
+conformal_loso,telehealth_combo,avqi3,0.52,,,,coverage
+conformal_loso,clean,wavlm_large,0.86,36.5,,,"coverage, mean width (CAPE-V points)"
+conformal_loso,pink20,wavlm_large,0.80,,,,coverage
+conformal_loso,pink10,wavlm_large,0.74,,,,coverage
+conformal_loso,reverb05,wavlm_large,0.84,,,,coverage
+conformal_loso,mic,wavlm_large,0.85,,,,coverage
+conformal_loso,phone_nb,wavlm_large,0.73,,,,coverage
+conformal_loso,opus12,wavlm_large,0.83,,,,coverage
+conformal_loso,telehealth_combo,wavlm_large,0.74,,,,coverage
+conformal_loso,clean,whisper_small,0.87,36.0,,,"coverage, mean width (CAPE-V points)"
+conformal_loso,pink20,whisper_small,0.79,,,,coverage
+conformal_loso,pink10,whisper_small,0.66,,,,coverage
+conformal_loso,reverb05,whisper_small,0.84,,,,coverage
+conformal_loso,mic,whisper_small,0.83,,,,coverage
+conformal_loso,phone_nb,whisper_small,0.62,,,,coverage
+conformal_loso,opus12,whisper_small,0.79,,,,coverage
+conformal_loso,telehealth_combo,whisper_small,0.74,,,,coverage
+conformal_cv,clean,avqi3,0.90,,,,coverage
+conformal_cv,pink20,avqi3,0.44,,,,coverage
+conformal_cv,pink10,avqi3,0.18,,,,coverage
+conformal_cv,reverb05,avqi3,0.72,,,,coverage
+conformal_cv,mic,avqi3,0.85,,,,coverage
+conformal_cv,phone_nb,avqi3,0.85,,,,coverage
+conformal_cv,opus12,avqi3,0.85,,,,coverage
+conformal_cv,telehealth_combo,avqi3,0.59,,,,coverage
+conformal_cv,clean,wavlm_large,0.90,,,,coverage
+conformal_cv,pink20,wavlm_large,0.87,,,,coverage
+conformal_cv,pink10,wavlm_large,0.83,,,,coverage
+conformal_cv,reverb05,wavlm_large,0.77,,,,coverage
+conformal_cv,mic,wavlm_large,0.90,,,,coverage
+conformal_cv,phone_nb,wavlm_large,0.79,,,,coverage
+conformal_cv,opus12,wavlm_large,0.87,,,,coverage
+conformal_cv,telehealth_combo,wavlm_large,0.85,,,,coverage
+conformal_cv,clean,whisper_small,0.92,,,,coverage
+conformal_cv,pink20,whisper_small,0.92,,,,coverage
+conformal_cv,pink10,whisper_small,0.81,,,,coverage
+conformal_cv,reverb05,whisper_small,0.91,,,,coverage
+conformal_cv,mic,whisper_small,0.91,,,,coverage
+conformal_cv,phone_nb,whisper_small,0.79,,,,coverage
+conformal_cv,opus12,whisper_small,0.90,,,,coverage
+conformal_cv,telehealth_combo,whisper_small,0.88,,,,coverage

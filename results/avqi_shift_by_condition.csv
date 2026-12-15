@@ -1,0 +1,9 @@
+condition,avqi_shift,avqi_spearman_capev,cpps_cs_shift_dB
+clean,0.00,0.760,0.00
+pink20,1.98,0.705,-2.12
+pink10,4.00,0.558,-3.50
+reverb05,1.16,0.737,-0.85
+mic,-0.95,0.740,0.26
+phone_nb,0.16,0.723,-0.55
+opus12,0.45,0.743,-1.02
+telehealth_combo,1.52,0.650,-2.31

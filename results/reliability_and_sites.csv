@@ -1,0 +1,10 @@
+quantity,BL,LA,NYU,PT,SJ,all,note
+recordings (all rated),20,47,29,133,67,296,PVQD v4
+recordings (evaluation set),20,46,29,124,67,286,files with every input and measure
+native sampling rate (kHz),44.1,44.1,44.1,25 (1 file 44.1),44.1,,from audio headers
+CAPE-V severity mean (SD),34.3 (21.7),21.0 (19.7),30.1 (26.4),38.6 (28.1),14.9 (10.0),,"raters 1-3, both sessions; SJ computed on 65 recordings before two sheet IDs were reconciled"
+/i/ recorded (% of files),95,98,3,2,96,,task map
+median /a/ used for AVQI (s),3.00,2.86,3.00,2.54,3.00,,middle <= 3 s of longest /a/
+inter-rater ICC(2,1) all files,0.740,0.735,0.739,0.753,0.321,0.746,"raters 1-3, time 1"
+inter-rater ICC(2,1) CAPE-V <= 48,0.413,0.423,0.423,0.405,0.260,,"raters 1-3, time 1"
+AVQI-3 vs CAPE-V Spearman rho,0.798,0.767,0.808,0.800,0.318,0.761,clean recordings

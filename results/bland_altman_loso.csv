@@ -1,0 +1,16 @@
+cond,method,bias,LoA_lo,LoA_hi,prop_bias_slope,prop_bias_p
+clean,avqi3,1.560,-27.295,30.415,-0.125,0.001
+clean,wavlm_large,0.444,-22.317,23.206,-0.162,0.000
+clean,whisper_small,1.677,-23.047,26.401,-0.050,0.122
+pink20,avqi3,22.362,-8.650,53.375,-0.479,0.000
+pink20,wavlm_large,-0.541,-27.333,26.251,-0.132,0.000
+pink20,whisper_small,3.076,-23.902,30.054,-0.029,0.402
+reverb05,avqi3,13.871,-15.772,43.514,-0.327,0.000
+reverb05,wavlm_large,4.476,-20.237,29.189,-0.378,0.000
+reverb05,whisper_small,2.560,-22.603,27.724,-0.089,0.008
+mic,avqi3,-8.131,-37.718,21.456,-0.188,0.000
+mic,wavlm_large,0.563,-23.187,24.314,-0.180,0.000
+mic,whisper_small,2.900,-21.741,27.540,-0.060,0.060
+telehealth_combo,avqi3,17.558,-15.253,50.369,-0.562,0.000
+telehealth_combo,wavlm_large,3.180,-24.601,30.961,-0.372,0.000
+telehealth_combo,whisper_small,5.352,-21.579,32.282,-0.088,0.013
